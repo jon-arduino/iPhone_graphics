@@ -59,8 +59,8 @@ DisplayModule displayTFT(tft);
 BLEManager ble;
 static BleGraphicsTransport bleTransport(ble);
 
-const char *ssid = "lotz_net1";
-const char *password = "thelotznetwork1";
+const char *ssid = "YOUR_SSID";
+const char *password = "YOUR_PASSWORD";
 
 // SoftAP fallback -- ESP32 hosts its own network when home network unavailable.
 // Also triggered by console 'w' command for demos away from home network.
